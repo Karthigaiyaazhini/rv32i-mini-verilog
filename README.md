@@ -21,3 +21,8 @@ A clean, modular, synthesizable single-cycle **RV32I RISC-V** processor core imp
     iverilog -o rv32i.vvp rtl/rv32i_alu.v rtl/rv32i_regfile.v rtl/rv32i_immgen.v rtl/rv32i_control.v rtl/rv32i_top.v tb/tb_rv32i_top.v
     vvp rv32i.vvp
     gtkwave rv32i_top.vcd &
+
+## Simulation Waveform
+RV32I single-cycle instruction execution showing PC progression, ALU results, register writeback, and memory access.
+
+![RV32I Mini GTKWave Waveform](docs/rv32i_mini_waveform.png)
